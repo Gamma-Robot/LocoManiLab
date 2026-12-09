@@ -140,3 +140,13 @@ LocoManiLab integrates its whole-body controllers (SONIC, HEFT, AMO, ScaleBFM, A
 ## Earlier project name
 
 Use `lab` as the primary command or `python -m locomanilab` to run the package directly. Configuration uses `LOCOMANILAB_*` variables. See [migration compatibility](docs/migration.md) for existing installations and generated data.
+
+## Community
+
+Scan the QR code to join the official LocoManiLab discussion group on WeChat.
+
+<img src="docs/assets/wechat.png" width="320" alt="QR code for the official LocoManiLab WeChat discussion group">
+
+If the QR code has expired, contact one of the authors on WeChat for a new invitation. Their personal WeChat IDs are `dwk8065`, `Bw_rooneY`, and `t834511033`.
+
+You can also email the corresponding author, Chenjia Bai, at [baicj@chinatelecom.cn](mailto:baicj@chinatelecom.cn).
